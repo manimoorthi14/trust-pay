@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+PyJWT
+bcrypt
+pandas
+numpy
+scikit-learn
+joblib
+pytest
+httpx
+python-multipart
